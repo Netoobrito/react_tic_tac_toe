@@ -11,5 +11,5 @@ Um Jogo da Velha desenvolvido em React com Vite, incluindo:
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/Santos-Oliveira/jogo-da-velha.git
+git clone https://github.com/Netoobrito/react_tic_tac_toe.git
 cd jogo-da-velha
